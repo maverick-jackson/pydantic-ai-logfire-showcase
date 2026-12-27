@@ -1,0 +1,85 @@
+# Fictional business. Only entries with status: approved are ever loaded.
+business: Larkspur Bicycle Workshop
+entries:
+  - id: hours
+    title: Opening hours
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      The workshop is open Tuesday to Friday from 9am to 6pm and Saturday from 10am to 4pm.
+      We are closed on Sunday and Monday.
+  - id: location
+    title: Location and parking
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Our address is 14 Mill Lane, next to the canal bridge. Free parking for customers is behind the building.
+  - id: tune-up
+    title: Tune-up service
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      A standard tune-up costs $85 and covers gears, brakes, wheel truing and a safety check.
+      Most tune-ups are ready within 3 working days.
+  - id: flat-repair
+    title: Flat tire and puncture repair
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Flat tire repair costs $18 including a new inner tube. Puncture repairs are done while you wait.
+  - id: ebike
+    title: Electric bike (e-bike) service
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      We service the brakes, gears and tires of electric bikes. We do not open or repair e-bike batteries or motors.
+  - id: rentals
+    title: Rental bikes
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Rental bikes cost $30 per day. Every rental includes a helmet and a lock. Renters must be 16 or older.
+  - id: warranty
+    title: Repair guarantee and warranty
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Repair labor is guaranteed for 90 days. The warranty does not cover crash damage or normal wear.
+  - id: booking
+    title: Booking and appointments
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Tune-ups need an appointment. Leave your name and email and a mechanic will confirm a time.
+      Walk-ins are welcome for flat tires.
+  - id: cancellation
+    title: Cancellation policy
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      You can cancel or move an appointment free of charge up to 24 hours before it starts.
+      Later cancellations cost $15.
+  - id: payment
+    title: Payment methods
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      We accept cash, debit cards and credit cards. We do not offer financing or store credit.
+  - id: pickup
+    title: Pickup and delivery
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Bike pickup and delivery costs $25 each way within 10 miles of the workshop.
+  - id: storage
+    title: Winter storage
+    status: approved
+    reviewed_by: workshop-manager
+    text: >-
+      Winter storage costs $60 per bike from November to March and includes a tire pressure check in spring.
+  - id: spring-sale
+    title: Spring sale discount
+    status: draft
+    reviewed_by: null
+    text: >-
+      Draft, not approved: 40 percent discount on every tune-up during the spring sale.
